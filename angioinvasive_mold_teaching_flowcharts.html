@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Angioinvasive Mold in Uncontrolled Diabetes - Teaching Flow Charts</title>
+  <style>
+    :root{
+      --bg:#000000;
+      --panel:#050505;
+      --fg:#f5f5f5;
+      --muted:#bdbdbd;
+      --line:#7a7a7a;
+      --cyan:#58d5ff;
+      --green:#7CFF8F;
+      --yellow:#FFD95E;
+      --orange:#FFAE57;
+      --red:#FF6B6B;
+      --purple:#C7A6FF;
+      --pink:#FF8FD8;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--fg);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+    .wrap{
+      max-width: 1500px;
+      margin: 0 auto;
+      padding: 28px 22px 54px;
+    }
+    .hero{
+      border:1px solid var(--line);
+      border-radius:18px;
+      background:linear-gradient(180deg,#050505,#000);
+      padding:24px 24px 16px;
+      margin-bottom:20px;
+      box-shadow: 0 0 0 1px rgba(255,255,255,0.02), 0 18px 50px rgba(0,0,0,0.45);
+    }
+    h1{
+      margin:0 0 8px 0;
+      font-size:30px;
+      color:var(--cyan);
+      line-height:1.15;
+    }
+    .subtitle{
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.45;
+      max-width:1000px;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(2, minmax(420px,1fr));
+      gap:18px;
+    }
+    .card{
+      border:1px solid var(--line);
+      border-radius:18px;
+      background:var(--panel);
+      padding:18px;
+      overflow:auto;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.35);
+    }
+    .card h2{
+      margin:0 0 12px 0;
+      font-size:20px;
+      line-height:1.2;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .meta{
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      font-size:12px;
+      color:var(--muted);
+      margin-bottom:10px;
+    }
+    pre{
+      margin:0;
+      white-space:pre;
+      line-height:1.18;
+      font-size:16px;
+      color:var(--fg);
+    }
+    .foot{
+      margin-top:18px;
+      color:var(--muted);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      font-size:12px;
+      line-height:1.45;
+    }
+    .cyan{color:var(--cyan);font-weight:700}
+    .green{color:var(--green);font-weight:700}
+    .yellow{color:var(--yellow);font-weight:700}
+    .orange{color:var(--orange);font-weight:700}
+    .red{color:var(--red);font-weight:700}
+    .purple{color:var(--purple);font-weight:700}
+    .pink{color:var(--pink);font-weight:700}
+    @media (max-width: 1100px){
+      .grid{grid-template-columns:1fr}
+    }
+    @media (max-width: 700px){
+      h1{font-size:24px}
+      pre{font-size:13px}
+      .wrap{padding:18px 12px 32px}
+      .card{padding:14px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>Angioinvasive Mold in Uncontrolled Diabetes</h1>
+      <div class="subtitle">
+        CPSolvers-style teaching flow charts drafted from your academy session notes. Built as a dark-background, text-first HTML teaching page:
+        signal recognition → localization → diagnostic fork → tissue strategy → treatment logic.
+      </div>
+    </section>
+
+    <section class="grid">
+
+      <article class="card">
+        <h2 class="yellow">1. Case Signal: when “otitis” is not just otitis</h2>
+        <div class="meta">Pattern recognition / problem representation</div>
+<pre>
+   Older patient + diabetes + months of progressive ENT symptoms
+                               │
+                               ▼
+   "refractory OM / drainage / hearing loss / headache"
+                               │
+                               ▼
+   red flags accumulate over time
+   ┌──────────────────────────────────────────────────────────────┐
+   │ • persistent despite antibiotics                            │
+   │ • bilateral or severe hearing impairment                    │
+   │ • facial nerve deficit                                      │
+   │ • very high ESR / CRP                                       │
+   │ • skull-base / dural / vascular abnormalities on imaging    │
+   └──────────────────────────────────────────────────────────────┘
+                               │
+                               ▼
+   think beyond routine infection
+                               │
+        ┌──────────────────────┼──────────────────────┐
+        ▼                      ▼                      ▼
+   invasive infection     infiltrative disease     vasculitis / mimic
+                               │
+                               ▼
+             this is a <span class="red">deep process crossing tissue planes</span>
+</pre>
+      </article>
+
+      <article class="card">
+        <h2 class="cyan">2. Root Problem: the unifying pathophysiology</h2>
+        <div class="meta">What ties the head-and-neck findings together?</div>
+<pre>
+   uncontrolled / moderately controlled diabetes
+                       │
+                       ▼
+           impaired host defense + favorable milieu
+                       │
+                       ▼
+              <span class="orange">angioinvasive mold infection</span>
+                       │
+     ┌─────────────────┼──────────────────┬──────────────────────┐
+     ▼                 ▼                  ▼                      ▼
+ direct tissue      vessel wall        skull-base /         cranial nerve
+ invasion           invasion           dural spread         dysfunction
+     │                 │                  │                      │
+     ▼                 ▼                  ▼                      ▼
+ destructive       arteritis /         osteomyelitis        VII / VIII ±
+ ENT disease       thrombosis          and enhancement      other CN effects
+     │                 │                  │                      │
+     └─────────────────┴──────────────┬───┴──────────────────────┘
+                                      ▼
+                          infarcts + progressive deficits
+
+   Teaching pearl:
+   <span class="green">Angioinvasive</span> = ischemia / thrombosis / infarcts from vascular invasion
+   <span class="yellow">Erosive</span>       = destructive contiguous spread without vascular phenotype
+</pre>
+      </article>
+
+      <article class="card">
+        <h2 class="green">3. Localization Pearls: facial weakness + hearing loss</h2>
+        <div class="meta">Why the nerve findings matter</div>
+<pre>
+   facial asymmetry in a slow, progressive head/neck syndrome
+                            │
+                            ▼
+                do not anchor on "Bell's palsy"
+                            │
+                            ▼
+   progressive course + otologic symptoms = <span class="red">compressive / infiltrative process</span>
+
+   facial nerve involvement
+   ┌──────────────────────────────────────────────────────────────┐
+   │ slowly progressive LMN-appearing facial weakness            │
+   │ can still be peripheral even if forehead looks relatively   │
+   │ spared; segmental peripheral lesions do happen              │
+   └──────────────────────────────────────────────────────────────┘
+
+   hearing loss
+   ┌──────────────────────────────────────────────────────────────┐
+   │ eustachian tube / middle ear disease → conductive component │
+   │ internal auditory canal / CN VIII involvement → sensorineural│
+   │ Weber + Rinne help classify what the MRI is trying to explain│
+   └──────────────────────────────────────────────────────────────┘
+
+   CPSolvers move:
+   symptom + anatomy + tempo
+   = where is the lesion, and is it compressive, infiltrative, or ischemic?
+</pre>
+      </article>
+
+      <article class="card">
+        <h2 class="purple">4. Diagnostic Fork in the Road</h2>
+        <div class="meta">How to reason without tunnel vision</div>
+<pre>
+   skull-base inflammatory / infiltrative process on MRI
+                         │
+                         ▼
+                what broad bucket fits best?
+                         │
+     ┌───────────────────┼────────────────────┬───────────────────┐
+     ▼                   ▼                    ▼                   ▼
+ <span class="orange">Infection</span>          <span class="purple">Vasculitis</span>          <span class="pink">Infiltrative</span>        <span class="yellow">Malignancy</span>
+     │                   │                    │                   │
+     │                   │                    │                   │
+ otologic source,     GPA / EGPA,        IgG4-RD, amyloid,    lymphoma,
+ tissue plane spread, ANCA context,      other infiltrative    metastatic,
+ galactomannan,       ischemia +          disorders             skull-base tumor
+ response to azole    inflammation
+     │                   │                    │                   │
+     └──────────────┬────┴─────────────┬──────┴──────────────┬────┘
+                    ▼                  ▼                     ▼
+         serologies can support     imaging can distract    tissue is decisive
+
+   Important note:
+   <span class="red">ANCA negative ≠ vasculitis excluded</span>
+   but
+   <span class="green">all vasculitis still wants histopathology when feasible</span>
+
+   Anti-fungal response is a clue, not a substitute for diagnostic discipline.
+</pre>
+      </article>
+
+      <article class="card">
+        <h2 class="orange">5. Imaging: helpful, but radiographically distracting</h2>
+        <div class="meta">Why the scan should not own the case</div>
+<pre>
+   MRI / PET-CT / vascular findings
+   ┌──────────────────────────────────────────────────────────────┐
+   │ soft tissue enhancement                                      │
+   │ skull-base osteomyelitis                                     │
+   │ dural thickening / enhancement                               │
+   │ ICA arteritis-like change                                    │
+   │ venous sinus thrombosis                                      │
+   │ acute infarcts                                               │
+   │ internal auditory canal / CN involvement                     │
+   └──────────────────────────────────────────────────────────────┘
+                              │
+                              ▼
+                     seductive but nonspecific map
+                              │
+                              ▼
+      the radiology tells you <span class="cyan">extent and anatomy</span>
+      but not always <span class="yellow">cause</span>
+
+   CPSolvers antidote to tunnel vision:
+   ┌──────────────────────────────────────────────────────────────┐
+   │ broaden the frame                                            │
+   │ • image the chest / elsewhere                                │
+   │ • look for LAD, disseminated disease, alternative primaries  │
+   │ • ask whether all findings fit one process                   │
+   │ • let imaging guide biopsy rather than end the reasoning     │
+   └──────────────────────────────────────────────────────────────┘
+</pre>
+      </article>
+
+      <article class="card">
+        <h2 class="red">6. Tissue Strategy: how to optimize the diagnosis</h2>
+        <div class="meta">Biopsy is not just “get tissue”; it is “get the right tissue”</div>
+<pre>
+   suspected infiltrative / invasive skull-base process
+                           │
+                           ▼
+                 choose the highest-yield target
+                           │
+      ┌────────────────────┼──────────────────────┬─────────────────┐
+      ▼                    ▼                      ▼
+  nasal cavity         ear / skull-base         other abnormal
+  or sinonasal         contiguous lesion         accessible site
+  abnormality          if safely reachable       outside head/neck
+      │                    │                      │
+      └────────────────────┴──────────────┬───────┘
+                                          ▼
+                           <span class="green">targeted biopsy with histopath</span>
+
+   What improves yield?
+   ┌──────────────────────────────────────────────────────────────┐
+   │ • biopsy the most abnormal / metabolically active site      │
+   │ • involve ENT / ID / radiology early                        │
+   │ • send for fungal stains / culture / pathology together     │
+   │ • avoid superficial, nonrepresentative sampling             │
+   └──────────────────────────────────────────────────────────────┘
+
+   Teaching pearl:
+   "When you think infiltrative disease, think tissue."
+</pre>
+      </article>
+
+      <article class="card">
+        <h2 class="pink">7. Management Logic: why voriconazole mattered</h2>
+        <div class="meta">Therapeutic response as a reasoning checkpoint</div>
+<pre>
+   if the working diagnosis is invasive mold
+                      │
+                      ▼
+             start targeted anti-fungal therapy
+                      │
+                      ▼
+         clinical improvement after voriconazole
+                      │
+                      ▼
+   raises the posterior probability of fungal disease
+                      │
+                      ▼
+   but still ask:
+   ┌──────────────────────────────────────────────────────────────┐
+   │ • Which mold? Aspergillus? Mucorales? other?                │
+   │ • Is there angioinvasion, contiguous erosion, or both?      │
+   │ • Is source control / debridement needed?                   │
+   │ • Is diabetes / metabolic status being corrected?           │
+   └──────────────────────────────────────────────────────────────┘
+
+   Treatment pearl:
+   anti-fungal therapy treats the organism
+   host optimization treats the terrain
+</pre>
+      </article>
+
+      <article class="card">
+        <h2 class="yellow">8. One-Line Takeaways</h2>
+        <div class="meta">Academy-session pearls distilled</div>
+<pre>
+   1) Adult ear disease that is aggressive, recurrent, or refractory
+      almost always deserves a deeper explanation.
+
+   2) Progressive facial weakness in this setting is not routine Bell's;
+      think compression, infiltration, or ischemic injury.
+
+   3) Very high inflammatory markers do not settle infection vs autoimmunity;
+      infection can make autoimmune disease seem plausible.
+
+   4) Serologies are supporting actors.
+      <span class="green">Histopathology remains center stage.</span>
+
+   5) Imaging can localize beautifully and mislead elegantly.
+
+   6) Angioinvasive mold is a vascular disease as much as an infectious disease.
+
+   7) When head-and-neck findings feel too busy, search for the root process,
+      not the loudest scan abnormality.
+</pre>
+      </article>
+
+    </section>
+
+    <div class="foot">
+      Drafted from your internal academy notes and organized into CPSolvers-style reasoning panels. This page is designed for easy editing:
+      each diagram is plain monospace text inside a styled HTML card. You can duplicate, trim, recolor, or rearrange panels quickly.
+    </div>
+  </div>
+</body>
+</html>
