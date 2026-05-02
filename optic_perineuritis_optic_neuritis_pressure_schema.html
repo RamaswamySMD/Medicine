@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Optic Nerve & Perineural Disease - Teaching Flow Charts</title>
+  <style>
+    :root{
+      --bg:#000000; --panel:#050505; --fg:#f5f5f5; --muted:#bdbdbd; --line:#777777;
+      --cyan:#58d5ff; --green:#7CFF8F; --yellow:#FFD95E; --orange:#FFAE57;
+      --red:#FF6B6B; --purple:#C7A6FF; --pink:#FF8FD8;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--fg);
+      font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace}
+    .wrap{max-width:1500px;margin:0 auto;padding:28px 22px 54px}
+    .hero{border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,#050505,#000);
+      padding:24px 24px 16px;margin-bottom:20px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+    h1{margin:0 0 8px 0;font-size:30px;color:var(--cyan);line-height:1.15}
+    .subtitle{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--muted);
+      font-size:14px;line-height:1.45;max-width:1000px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(420px,1fr));gap:18px}
+    .card{border:1px solid var(--line);border-radius:18px;background:var(--panel);padding:18px;
+      overflow:auto;box-shadow:0 16px 40px rgba(0,0,0,.35)}
+    .card h2{margin:0 0 12px 0;font-size:20px;line-height:1.2}
+    .meta{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:12px;color:var(--muted);margin-bottom:10px}
+    pre{margin:0;white-space:pre;line-height:1.18;font-size:16px;color:var(--fg)}
+    .foot{margin-top:18px;color:var(--muted);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+      font-size:12px;line-height:1.45}
+    .cyan{color:var(--cyan);font-weight:700}.green{color:var(--green);font-weight:700}
+    .yellow{color:var(--yellow);font-weight:700}.orange{color:var(--orange);font-weight:700}
+    .red{color:var(--red);font-weight:700}.purple{color:var(--purple);font-weight:700}.pink{color:var(--pink);font-weight:700}
+    @media(max-width:1100px){.grid{grid-template-columns:1fr}}
+    @media(max-width:700px){h1{font-size:24px}pre{font-size:13px}.wrap{padding:18px 12px 32px}.card{padding:14px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>Optic Nerve vs Optic Nerve Sheath vs Pressure Disease</h1>
+      <div class="subtitle">
+        CPSolvers-style visual schema for separating optic neuritis, optic perineuritis, ischemic optic neuropathy,
+        glaucoma, and intracranial hypertension.
+      </div>
+    </section>
+
+    <section class="grid">
+
+      <article class="card">
+        <h2 class="cyan">1. First Fork: where is the problem?</h2>
+        <div class="meta">Optic nerve, optic nerve sheath, eye pressure, or brain pressure?</div>
+<pre>
+   patient with visual symptoms ± headache
+                    │
+                    ▼
+          localize the threatened structure
+                    │
+   ┌────────────────┼────────────────┬────────────────┐
+   ▼                ▼                ▼                ▼
+<span class="red">optic nerve</span>     <span class="purple">nerve sheath</span>     <span class="yellow">eye pressure</span>     <span class="orange">brain pressure</span>
+   │                │                │                │
+   ▼                ▼                ▼                ▼
+optic neuritis   optic             glaucoma        intracranial
+ischemic optic   perineuritis      spectrum        hypertension
+neuropathy       orbital issue                     / raised ICP
+toxic/nutrient
+neuropathy
+
+   Core move:
+   do not call every painful optic problem "optic neuritis."
+   Some are <span class="purple">perineural / orbital</span>, not primary nerve inflammation.
+</pre>
+      </article>
+
+      <article class="card">
+        <h2 class="purple">2. Optic Perineuritis vs Optic Neuritis</h2>
+        <div class="meta">The key distinction: sheath/orbit vs nerve</div>
+<pre>
+                optic neuritis                         optic perineuritis
+                     │                                      │
+                     ▼                                      ▼
+          primary inflammation of                 inflammation around the
+              the optic nerve                      optic nerve / sheath
+                     │                                      │
+                     ▼                                      ▼
+          vision loss is often                     orbital / periorbital
+          the dominant event                       inflammatory phenotype
+                     │                                      │
+                     ▼                                      ▼
+          acute/subacute visual                    headache, blur, pain,
+          compromise                               orbital symptoms possible
+
+   Conceptual image:
+
+          OPTIC NEURITIS                  OPTIC PERINEURITIS
+          ┌──────────────┐                ┌──────────────────┐
+          │  nerve sick  │                │ sheath/orbit sick │
+          └──────────────┘                └──────────────────┘
+                 │                                 │
+                 ▼                                 ▼
+          demyelinating /                  infiltrative, inflammatory,
+          inflammatory nerve               infectious, autoimmune mimics
+
+   Memory hook:
+   <span class="red">optic neuritis = nerve</span>
+   <span class="purple">optic perineuritis = around the nerve</span>
+</pre>
+      </article>
+
+      <article class="card">
+        <h2 class="red">3. Optic Nerve Injury: fast vision loss bucket</h2>
+        <div class="meta">When the nerve itself is the primary target</div>
+<pre>
+   primary optic nerve process
+              │
+              ▼
+   visual loss is often early and central to presentation
+              │
+   ┌──────────┼───────────┬────────────┬──────────────┐
+   ▼          ▼           ▼            ▼              ▼
+optic      ischemic     toxic       nutritional      compressive
+neuritis   optic        optic       optic            optic
+           neuropathy   neuropathy  neuropathy       neuropathy
+              │           │            │              │
+              ▼           ▼            ▼              ▼
+          <span class="yellow">GCA optic</span>   amiodarone   B12/copper/     tumor,
+          <span class="yellow">nerve stroke</span>              thiamine etc    orbital mass
+
+   GCA pearl:
+   older patient + headache/jaw claudication/scalp tenderness
+   + acute monocular visual loss
+          │
+          ▼
+   treat immediately; do not wait for biopsy to protect vision
+
+   Teaching contrast:
+   nerve diseases often announce themselves with vision loss.
+   pressure diseases may give a longer runway before frank compromise.
+</pre>
+      </article>
+
+      <article class="card">
+        <h2 class="yellow">4. Pressure Disease: eye pressure vs brain pressure</h2>
+        <div class="meta">Both can affect the optic disc, but the pressure source differs</div>
+<pre>
+   visual symptoms with pressure physiology
+                  │
+                  ▼
+          where is the pressure coming from?
+                  │
+        ┌─────────┴─────────┐
+        ▼                   ▼
+   <span class="yellow">inside the eye</span>        <span class="orange">inside the skull</span>
+   glaucoma             intracranial hypertension
+        │                   │
+        ▼                   ▼
+   optic nerve head     papilledema from raised ICP
+   pressure injury      transmitted to optic disc
+        │                   │
+        ▼                   ▼
+   optic nerve cupping  optic disc swelling
+
+   Shared early clue:
+   ┌──────────────────────────────────────────────────────┐
+   │ enlargement of blind spot may precede obvious        │
+   │ visual compromise                                    │
+   └──────────────────────────────────────────────────────┘
+
+   Key contrast:
+   <span class="yellow">glaucoma → cupping</span>
+   <span class="orange">intracranial hypertension → disc edema / papilledema</span>
+</pre>
+      </article>
+
+      <article class="card">
+        <h2 class="green">5. Tempo: immediate loss vs lead-in time</h2>
+        <div class="meta">Tempo is one of the highest-yield diagnostic clues</div>
+<pre>
+   visual pathway complaint
+              │
+              ▼
+        ask: how fast did vision go bad?
+              │
+   ┌──────────┼───────────────────────┐
+   ▼                                  ▼
+<span class="red">immediate / acute loss</span>             <span class="yellow">lead-in period</span>
+   │                                  │
+   ▼                                  ▼
+optic neuritis                    pressure physiology
+ischemic optic neuropathy         glaucoma / raised ICP
+vascular events                   compressive orbital disease
+   │                                  │
+   ▼                                  ▼
+vision loss is the event          headache / blur / blind spot
+                                  may precede visual decline
+
+   Pattern:
+   <span class="red">nerve infarct / neuritis → vision loss up front</span>
+   <span class="yellow">pressure → blind spot enlargement first, vision later</span>
+</pre>
+      </article>
+
+      <article class="card">
+        <h2 class="orange">6. Fundus / Exam Translation</h2>
+        <div class="meta">What the eye exam is trying to tell you</div>
+<pre>
+   optic disc appearance
+          │
+          ▼
+   ┌──────────────────────┬──────────────────────┬──────────────────────┐
+   ▼                      ▼                      ▼
+<span class="yellow">cupping</span>                 <span class="orange">disc edema</span>              pallor
+   │                      │                      │
+   ▼                      ▼                      ▼
+glaucoma              papilledema /           chronic optic
+pressure injury       raised ICP              neuropathy
+   │                      │                      │
+   ▼                      ▼                      ▼
+eye pressure          brain pressure          prior injury
+
+   Practical language:
+   "Glaucoma injures the optic nerve head and causes cupping."
+   "Raised ICP causes papilledema — swelling of the optic disc."
+
+   Do not collapse these into one bucket:
+   both are pressure problems, but they are anatomically different.
+</pre>
+      </article>
+
+      <article class="card">
+        <h2 class="pink">7. Clinical Sorting Schema</h2>
+        <div class="meta">Quick CPSolvers bedside version</div>
+<pre>
+   visual symptoms ± headache
+              │
+              ▼
+   1) Is vision loss immediate and dominant?
+        │
+        ├── yes → optic nerve disease
+        │        neuritis / ischemic / toxic / nutritional / GCA
+        │
+        └── no → look for pressure or orbital disease
+                 │
+                 ├── headache + blur + enlarged blind spot
+                 │       → raised ICP / papilledema
+                 │
+                 ├── optic nerve cupping
+                 │       → glaucoma
+                 │
+                 └── orbital symptoms / perineural inflammation
+                         → optic perineuritis
+
+   Final pivot:
+   <span class="cyan">nerve</span> vs <span class="purple">sheath/orbit</span> vs <span class="yellow">eye pressure</span> vs <span class="orange">brain pressure</span>
+</pre>
+      </article>
+
+      <article class="card">
+        <h2 class="cyan">8. One-Line Takeaways</h2>
+        <div class="meta">High-yield teaching points</div>
+<pre>
+   1) Optic perineuritis is not simply optic neuritis;
+      it is an optic nerve sheath / orbital inflammatory problem.
+
+   2) Optic neuritis and ischemic optic neuropathy often present
+      with visual loss as the main event.
+
+   3) GCA can cause an optic nerve stroke;
+      in the right patient, treatment is urgent.
+
+   4) Glaucoma and raised ICP are both pressure problems,
+      but the pressure source is different.
+
+   5) Glaucoma → optic nerve cupping.
+
+   6) Raised ICP → optic disc edema / papilledema.
+
+   7) Enlarged blind spot is a key early pressure clue;
+      frank visual compromise can come later.
+
+   8) Localize first. Diagnose second.
+</pre>
+      </article>
+
+    </section>
+
+    <div class="foot">
+      Drafted from your notes as an editable HTML teaching page. For medical teaching only; final clinical use should be paired with ophthalmology/neuro-ophthalmology evaluation and context-specific guidelines.
+    </div>
+  </div>
+</body>
+</html>
