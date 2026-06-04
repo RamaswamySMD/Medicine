@@ -1,0 +1,46 @@
+flowchart TD
+    A["👩 45F with severe headache\nnausea + photophobia + phonophobia"] --> B{"Is this just migraine?"}
+
+    B -->|"Maybe, but check for red flags"| C["🔍 Look for the mismatch"]
+    C --> C1["🌊 Cold water exposure"]
+    C --> C2["⚡ Explosive / severe quality"]
+    C --> C3["🔁 Recurrent headache over days"]
+    C --> C4["🧍 Positional worsening"]
+    C --> C5["👁 Eyelid drooping / blurry vision"]
+    C --> C6["💊 Duloxetine, stimulant, cannabis"]
+
+    C1 --> D["🚩 Vascular headache concern"]
+    C2 --> D
+    C3 --> D
+    C4 --> D
+    C5 --> D
+    C6 --> D
+
+    D --> E["📸 Repeat CT Head / MRI Brain"]
+    E --> F["🩸 Subtle wedge-shaped hyperdensity"]
+    F --> G["🌙 Convexity SAH"]
+
+    G --> H["🧭 CTA / MRA Head & Neck"]
+    H --> I{"Vessel pattern?"}
+
+    I -->|"📿 Bead-on-string\nmultifocal narrowing"| J["🌊 RCVS favored"]
+    I -->|"🎈 Focal aneurysm\nbasal SAH"| K["🚨 Aneurysmal SAH"]
+    I -->|"🧬 Venous thrombosis"| L["🩸 CVST"]
+    I -->|"🔥 Inflammatory CSF\nvessel-wall enhancement"| M["🧠 CNS vasculitis"]
+    I -->|"🌁 Posterior edema\nHTN / eclampsia / drugs"| N["⚡ PRES"]
+
+    J --> O["✅ Treat as RCVS after excluding mimics"]
+
+    classDef patient fill:#f3e8ff,stroke:#7e22ce,stroke-width:2px,color:#111;
+    classDef redflag fill:#ffe4e6,stroke:#e11d48,stroke-width:2px,color:#111;
+    classDef imaging fill:#dbeafe,stroke:#2563eb,stroke-width:2px,color:#111;
+    classDef blood fill:#fee2e2,stroke:#dc2626,stroke-width:2px,color:#111;
+    classDef rcvs fill:#dcfce7,stroke:#16a34a,stroke-width:3px,color:#111;
+    classDef mimic fill:#fef3c7,stroke:#d97706,stroke-width:2px,color:#111;
+
+    class A,B,C patient;
+    class C1,C2,C3,C4,C5,C6,D redflag;
+    class E,H,I imaging;
+    class F,G blood;
+    class J,O rcvs;
+    class K,L,M,N mimic;
